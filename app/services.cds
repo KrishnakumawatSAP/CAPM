@@ -9,3 +9,5 @@ using from './zinvoicestatusvalues/annotations';
 using from './zmaterial/annotations';
 
 using from './zproductmaster/annotations';
+
+using from './invoicescustom/annotations';

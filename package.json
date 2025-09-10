@@ -22,7 +22,8 @@
     "dotenv": "^16.3.1",
     "express": "^4",
     "passport": "^0",
-    "querystring": "^0.2.1"
+    "querystring": "^0.2.1",
+    "@sap/cds": "^6.8.2"
   },
   "peerDependencies": {
     "@cap-js/attachments": "1.2.1",
@@ -34,7 +35,8 @@
     "@sap/cds-dk": "^8",
     "@sap/eslint-plugin-cds": "^3",
     "mbt": "^1.2.28",
-    "rimraf": "^3.0.2"
+    "rimraf": "^3.0.2",
+    "cds-plugin-ui5": "^0.13.0"
   },
   "scripts": {
     "start": "cds-serve",
@@ -44,11 +46,12 @@
     "deploy": "cf deploy mta_archives/archive.mtar --retries 1",
     "clean": "rimraf \"**/*mta_archives\" \"**/*gen\" \"**/*resources\" \"**/*dist\" \"**/*node_modules\" \"**/*package-lock.json\"",
     "all": "npm run clean && npm install && npm run cds && npm run build && npm run deploy",
-    "watch-zinvoicesmain": "cds watch --open zinvoicesmain/webapp/index.html?sap-ui-xx-viewCache=false",
+    "watch-zinvoicesmain": "cds watch --open zinvoicesmain/index.html?sap-ui-xx-viewCache=false --livereload false",
     "hybrid": "cds watch --profile hybrid",
     "kill": "lsof -i :4004 | grep LISTEN | awk '{print $2}' | xargs kill -9 || echo 'No process running on port 4004'",
-    "watch-zmaterial": "cds watch --open zmaterial/webapp/index.html?sap-ui-xx-viewCache=false",
-    "watch-zproductmaster": "cds watch --open zproductmaster/webapp/index.html?sap-ui-xx-viewCache=false"
+    "watch-zmaterial": "cds watch --open zmaterial/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-zproductmaster": "cds watch --open zproductmaster/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-invoicescustom": "cds watch --open invoicescustom/index.html?sap-ui-xx-viewCache=false --livereload false"
   },
   "cds": {
     "requires": {
@@ -147,6 +150,10 @@
     "app/zcurrencies",
     "app/zinvoicestatusvalues",
     "app/zmaterial",
-    "app/zproductmaster"
+    "app/zproductmaster",
+    "app/invoicescustom"
+  ],
+  "workspaces": [
+    "app/*"
   ]
 }

@@ -1,0 +1,22 @@
+<core:FragmentDefinition xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:commons="sap.suite.ui.commons">
+  <commons:ProcessFlow id="myProcessFlow"
+                       scrollable="true"
+                       nodes="{header>/nodes}"
+                       lanes="{header>/lanes}">
+    <commons:nodes>
+      <commons:ProcessFlowNode nodeId="{header>id}"
+                               laneId="{header>lane}"
+                               title="{header>title}"
+                               state="{header>state}"
+                               texts="{header>texts}" />
+    </commons:nodes>
+    <commons:lanes>
+      <commons:ProcessFlowLaneHeader laneId="{header>id}"
+                                     iconSrc="{header>icon}"
+                                     text="{header>label}"
+                                     position="{header>pos}" />
+    </commons:lanes>
+  </commons:ProcessFlow>
+</core:FragmentDefinition>

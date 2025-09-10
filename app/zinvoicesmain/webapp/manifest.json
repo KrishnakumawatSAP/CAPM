@@ -235,6 +235,16 @@
           "id": "InvoiceObjectPage",
           "name": "sap.fe.templates.ObjectPage",
           "options": {
+             "viewExtensions": {
+              "sap.fe.templates.ObjectPage.ObjectPageHeader": {
+                "fragment": "zinvoicesmain.ext.fragment.ObjectPageHeader"
+              }
+            },
+            "controllerExtensions": {
+              "sap.fe.templates.ObjectPage.ObjectPageController": {
+                "controllerName": "zinvoicesmain.ext.controller.ObjectPageExt"
+              }
+            },
             "settings": {
               "editableHeaderContent": false,
               "contextPath": "/Invoice",
@@ -277,6 +287,15 @@
       "type": "XML",
       "async": true,
       "id": "appRootView"
+    },
+    "extends": {
+      "extensions": {
+        "sap.ui.controllerExtensions": {
+          "sap.fe.templates.ObjectPage.ObjectPageController": {
+            "controllerName": "zinvoicesmain.ext.controller.ObjectPageExt"
+          }
+        }
+      }
     }
   },
   "sap.fiori": {

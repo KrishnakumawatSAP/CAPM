@@ -121,6 +121,10 @@ modules:
       - zproductmaster.zip
       name: zproductmaster
       target-path: resources/
+    - artifacts:
+      - invoicescustom.zip
+      name: invoicescustom
+      target-path: resources/
 - name: zinvoicesmain
   type: html5
   path: app/zinvoicesmain
@@ -164,6 +168,16 @@ modules:
 - name: zproductmaster
   type: html5
   path: app/zproductmaster
+  build-parameters:
+    build-result: dist
+    builder: custom
+    commands:
+    - npm install
+    - npm run build:cf
+    supported-platforms: []
+- name: invoicescustom
+  type: html5
+  path: app/invoicescustom
   build-parameters:
     build-result: dist
     builder: custom

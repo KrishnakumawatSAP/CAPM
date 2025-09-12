@@ -11,3 +11,5 @@ using from './zmaterial/annotations';
 using from './zproductmaster/annotations';
 
 using from './invoicescustom/annotations';
+
+using from './invoicefreestyle/annotations';

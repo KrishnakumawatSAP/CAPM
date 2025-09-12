@@ -11,9 +11,19 @@ sap.ui.define(
              * Can be used to modify the View before it is displayed, to bind event handlers and do other one-time initialization.
              * @memberOf invoicescustom.ext.main.Main
              */
-            //  onInit: function () {
-            //      PageController.prototype.onInit.apply(this, arguments); // needs to be called to properly initialize the page controller
-            //  },
+             onInit: function () {
+                 PageController.prototype.onInit.apply(this, arguments); // needs to be called to properly initialize the page controller
+                //   var oModel = this.getModel();
+                //   var oTable = this.byId("invoicescustom::InvoiceMain--bookTable")
+                //   oTable.b
+                //  var oTable = this.byId("bookTable");
+
+                // // bind items programmatically to /Invoice entity
+                // oTable.bindItems({
+                //     path: "/Invoice",
+                //     template: oTable.getBindingInfo("items").template.clone()
+                // });
+             },
 
             /**
              * Similar to onAfterRendering, but this hook is invoked before the controller's View is re-rendered

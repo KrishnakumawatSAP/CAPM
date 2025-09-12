@@ -51,7 +51,8 @@
     "kill": "lsof -i :4004 | grep LISTEN | awk '{print $2}' | xargs kill -9 || echo 'No process running on port 4004'",
     "watch-zmaterial": "cds watch --open zmaterial/index.html?sap-ui-xx-viewCache=false --livereload false",
     "watch-zproductmaster": "cds watch --open zproductmaster/index.html?sap-ui-xx-viewCache=false --livereload false",
-    "watch-invoicescustom": "cds watch --open invoicescustom/index.html?sap-ui-xx-viewCache=false --livereload false"
+    "watch-invoicescustom": "cds watch --open invoicescustom/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-invoicefreestyle": "cds watch --open invoicefreestyle/index.html?sap-ui-xx-viewCache=false --livereload false"
   },
   "cds": {
     "requires": {
@@ -151,7 +152,8 @@
     "app/zinvoicestatusvalues",
     "app/zmaterial",
     "app/zproductmaster",
-    "app/invoicescustom"
+    "app/invoicescustom",
+    "app/invoicefreestyle"
   ],
   "workspaces": [
     "app/*"
